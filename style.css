@@ -1,0 +1,56 @@
+:root {
+    color-scheme: light;
+    --page-background: #f2f5fb;
+    --accent: #3157d5;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at top left, rgba(49, 87, 213, 0.10), transparent 32rem),
+        var(--page-background);
+}
+
+.registration-container {
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+}
+
+.registration-card {
+    border-radius: 1rem;
+    box-shadow: 0 1rem 3rem rgba(34, 48, 84, 0.10);
+}
+
+.eyebrow {
+    color: var(--accent);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+.form-label {
+    font-weight: 600;
+}
+
+.form-control,
+.form-select {
+    min-height: 2.9rem;
+}
+
+.btn-primary {
+    background-color: var(--accent);
+    border-color: var(--accent);
+}
+
+.btn-primary:hover {
+    background-color: #2446b5;
+    border-color: #2446b5;
+}
+
+@media (max-width: 575.98px) {
+    .registration-container {
+        padding-top: 1.5rem !important;
+        padding-bottom: 1.5rem !important;
+    }
+}
